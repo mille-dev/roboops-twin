@@ -1,0 +1,62 @@
+[0.000000] (-) TimerEvent: {}
+[0.000491] (roboops_day1) JobQueued: {'identifier': 'roboops_day1', 'dependencies': OrderedDict()}
+[0.000849] (roboops_day1) JobStarted: {'identifier': 'roboops_day1'}
+[0.100095] (-) TimerEvent: {}
+[0.202957] (-) TimerEvent: {}
+[0.303942] (-) TimerEvent: {}
+[0.405019] (-) TimerEvent: {}
+[0.506959] (-) TimerEvent: {}
+[0.608010] (-) TimerEvent: {}
+[0.710168] (-) TimerEvent: {}
+[0.810784] (-) TimerEvent: {}
+[0.905854] (roboops_day1) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/roboops_day1', 'build', '--build-base', '/workspace/roboops-twin/ros2_ws/build/roboops_day1/build', 'install', '--record', '/workspace/roboops-twin/ros2_ws/build/roboops_day1/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/workspace/roboops-twin/ros2_ws/src/roboops_day1', 'env': {'HOSTNAME': 'af23a6cb8d54', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'PWD': '/workspace/roboops-twin/ros2_ws/build/roboops_day1', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/roboops-twin/ros2_ws/build/roboops_day1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[0.913683] (-) TimerEvent: {}
+[1.014868] (-) TimerEvent: {}
+[1.118816] (-) TimerEvent: {}
+[1.220007] (-) TimerEvent: {}
+[1.220823] (roboops_day1) StdoutLine: {'line': b'running egg_info\n'}
+[1.222677] (roboops_day1) StdoutLine: {'line': b'creating ../../build/roboops_day1/roboops_day1.egg-info\n'}
+[1.223859] (roboops_day1) StdoutLine: {'line': b'writing ../../build/roboops_day1/roboops_day1.egg-info/PKG-INFO\n'}
+[1.226257] (roboops_day1) StdoutLine: {'line': b'writing dependency_links to ../../build/roboops_day1/roboops_day1.egg-info/dependency_links.txt\n'}
+[1.228344] (roboops_day1) StdoutLine: {'line': b'writing entry points to ../../build/roboops_day1/roboops_day1.egg-info/entry_points.txt\n'}
+[1.230427] (roboops_day1) StdoutLine: {'line': b'writing requirements to ../../build/roboops_day1/roboops_day1.egg-info/requires.txt\n'}
+[1.232250] (roboops_day1) StdoutLine: {'line': b'writing top-level names to ../../build/roboops_day1/roboops_day1.egg-info/top_level.txt\n'}
+[1.236701] (roboops_day1) StdoutLine: {'line': b"writing manifest file '../../build/roboops_day1/roboops_day1.egg-info/SOURCES.txt'\n"}
+[1.248400] (roboops_day1) StdoutLine: {'line': b"reading manifest file '../../build/roboops_day1/roboops_day1.egg-info/SOURCES.txt'\n"}
+[1.256751] (roboops_day1) StdoutLine: {'line': b"writing manifest file '../../build/roboops_day1/roboops_day1.egg-info/SOURCES.txt'\n"}
+[1.258336] (roboops_day1) StdoutLine: {'line': b'running build\n'}
+[1.259359] (roboops_day1) StdoutLine: {'line': b'running build_py\n'}
+[1.261175] (roboops_day1) StdoutLine: {'line': b'creating /workspace/roboops-twin/ros2_ws/build/roboops_day1/build\n'}
+[1.263122] (roboops_day1) StdoutLine: {'line': b'creating /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib\n'}
+[1.264720] (roboops_day1) StdoutLine: {'line': b'creating /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1\n'}
+[1.266161] (roboops_day1) StdoutLine: {'line': b'copying roboops_day1/__init__.py -> /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1\n'}
+[1.270681] (roboops_day1) StdoutLine: {'line': b'copying roboops_day1/mission_status_monitor.py -> /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1\n'}
+[1.278122] (roboops_day1) StdoutLine: {'line': b'copying roboops_day1/mission_status_publisher.py -> /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1\n'}
+[1.284733] (roboops_day1) StdoutLine: {'line': b'running install\n'}
+[1.288395] (roboops_day1) StdoutLine: {'line': b'running install_lib\n'}
+[1.291304] (roboops_day1) StdoutLine: {'line': b'creating /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1\n'}
+[1.292953] (roboops_day1) StdoutLine: {'line': b'copying /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1/__init__.py -> /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1\n'}
+[1.296529] (roboops_day1) StdoutLine: {'line': b'copying /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1/mission_status_monitor.py -> /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1\n'}
+[1.300360] (roboops_day1) StdoutLine: {'line': b'copying /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1/mission_status_publisher.py -> /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1\n'}
+[1.310428] (roboops_day1) StdoutLine: {'line': b'byte-compiling /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1/__init__.py to __init__.cpython-310.pyc\n'}
+[1.315117] (roboops_day1) StdoutLine: {'line': b'byte-compiling /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1/mission_status_monitor.py to mission_status_monitor.cpython-310.pyc\n'}
+[1.320812] (-) TimerEvent: {}
+[1.326461] (roboops_day1) StdoutLine: {'line': b'byte-compiling /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1/mission_status_publisher.py to mission_status_publisher.cpython-310.pyc\n'}
+[1.330226] (roboops_day1) StdoutLine: {'line': b'running install_data\n'}
+[1.332156] (roboops_day1) StdoutLine: {'line': b'creating /workspace/roboops-twin/ros2_ws/install/roboops_day1/share/ament_index\n'}
+[1.335236] (roboops_day1) StdoutLine: {'line': b'creating /workspace/roboops-twin/ros2_ws/install/roboops_day1/share/ament_index/resource_index\n'}
+[1.337517] (roboops_day1) StdoutLine: {'line': b'creating /workspace/roboops-twin/ros2_ws/install/roboops_day1/share/ament_index/resource_index/packages\n'}
+[1.339132] (roboops_day1) StdoutLine: {'line': b'copying resource/roboops_day1 -> /workspace/roboops-twin/ros2_ws/install/roboops_day1/share/ament_index/resource_index/packages\n'}
+[1.341667] (roboops_day1) StdoutLine: {'line': b'copying package.xml -> /workspace/roboops-twin/ros2_ws/install/roboops_day1/share/roboops_day1\n'}
+[1.346232] (roboops_day1) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.350503] (roboops_day1) StdoutLine: {'line': b'Copying ../../build/roboops_day1/roboops_day1.egg-info to /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1-0.0.0-py3.10.egg-info\n'}
+[1.389810] (roboops_day1) StdoutLine: {'line': b'running install_scripts\n'}
+[1.421924] (-) TimerEvent: {}
+[1.437891] (roboops_day1) StdoutLine: {'line': b'Installing mission_status_monitor script to /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/roboops_day1\n'}
+[1.441216] (roboops_day1) StdoutLine: {'line': b'Installing mission_status_publisher script to /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/roboops_day1\n'}
+[1.445121] (roboops_day1) StdoutLine: {'line': b"writing list of installed files to '/workspace/roboops-twin/ros2_ws/build/roboops_day1/install.log'\n"}
+[1.503947] (roboops_day1) CommandEnded: {'returncode': 0}
+[1.523069] (-) TimerEvent: {}
+[1.629600] (-) TimerEvent: {}
+[1.681003] (roboops_day1) JobEnded: {'identifier': 'roboops_day1', 'rc': 0}
+[1.688162] (-) EventReactorShutdown: {}

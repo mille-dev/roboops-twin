@@ -1,0 +1,13 @@
+Metadata-Version: 2.1
+Name: roboops-day1
+Version: 0.0.0
+Summary: 01 ROS 2 nodes for RoboOps mission status publishing and monitoring.
+Home-page: UNKNOWN
+Maintainer: Lee
+Maintainer-email: lee@example.com
+License: Apache-2.0
+Platform: UNKNOWN
+Provides-Extra: test
+
+UNKNOWN
+

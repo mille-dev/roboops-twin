@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/roboops_day1/roboops_day1.egg-info
+writing ../../build/roboops_day1/roboops_day1.egg-info/PKG-INFO
+writing dependency_links to ../../build/roboops_day1/roboops_day1.egg-info/dependency_links.txt
+writing entry points to ../../build/roboops_day1/roboops_day1.egg-info/entry_points.txt
+writing requirements to ../../build/roboops_day1/roboops_day1.egg-info/requires.txt
+writing top-level names to ../../build/roboops_day1/roboops_day1.egg-info/top_level.txt
+writing manifest file '../../build/roboops_day1/roboops_day1.egg-info/SOURCES.txt'
+reading manifest file '../../build/roboops_day1/roboops_day1.egg-info/SOURCES.txt'
+writing manifest file '../../build/roboops_day1/roboops_day1.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /workspace/roboops-twin/ros2_ws/build/roboops_day1/build
+creating /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib
+creating /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1
+copying roboops_day1/__init__.py -> /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1
+copying roboops_day1/mission_status_monitor.py -> /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1
+copying roboops_day1/mission_status_publisher.py -> /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1
+running install
+running install_lib
+creating /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1
+copying /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1/__init__.py -> /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1
+copying /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1/mission_status_monitor.py -> /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1
+copying /workspace/roboops-twin/ros2_ws/build/roboops_day1/build/lib/roboops_day1/mission_status_publisher.py -> /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1
+byte-compiling /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1/__init__.py to __init__.cpython-310.pyc
+byte-compiling /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1/mission_status_monitor.py to mission_status_monitor.cpython-310.pyc
+byte-compiling /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1/mission_status_publisher.py to mission_status_publisher.cpython-310.pyc
+running install_data
+creating /workspace/roboops-twin/ros2_ws/install/roboops_day1/share/ament_index
+creating /workspace/roboops-twin/ros2_ws/install/roboops_day1/share/ament_index/resource_index
+creating /workspace/roboops-twin/ros2_ws/install/roboops_day1/share/ament_index/resource_index/packages
+copying resource/roboops_day1 -> /workspace/roboops-twin/ros2_ws/install/roboops_day1/share/ament_index/resource_index/packages
+copying package.xml -> /workspace/roboops-twin/ros2_ws/install/roboops_day1/share/roboops_day1
+running install_egg_info
+Copying ../../build/roboops_day1/roboops_day1.egg-info to /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1-0.0.0-py3.10.egg-info
+running install_scripts
+Installing mission_status_monitor script to /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/roboops_day1
+Installing mission_status_publisher script to /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/roboops_day1
+writing list of installed files to '/workspace/roboops-twin/ros2_ws/build/roboops_day1/install.log'

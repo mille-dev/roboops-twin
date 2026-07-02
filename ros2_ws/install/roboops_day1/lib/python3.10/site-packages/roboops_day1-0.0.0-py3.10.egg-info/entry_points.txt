@@ -1,0 +1,4 @@
+[console_scripts]
+mission_status_monitor = roboops_day1.mission_status_monitor:main
+mission_status_publisher = roboops_day1.mission_status_publisher:main
+

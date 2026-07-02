@@ -1,0 +1,22 @@
+[0.936s] Invoking command in '/workspace/roboops-twin/ros2_ws/src/roboops_day1': PYTHONPATH=/workspace/roboops-twin/ros2_ws/build/roboops_day1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/roboops_day1 build --build-base /workspace/roboops-twin/ros2_ws/build/roboops_day1/build install --record /workspace/roboops-twin/ros2_ws/build/roboops_day1/install.log --single-version-externally-managed install_data
+[1.330s] running egg_info
+[1.331s] writing ../../build/roboops_day1/roboops_day1.egg-info/PKG-INFO
+[1.332s] writing dependency_links to ../../build/roboops_day1/roboops_day1.egg-info/dependency_links.txt
+[1.334s] writing entry points to ../../build/roboops_day1/roboops_day1.egg-info/entry_points.txt
+[1.335s] writing requirements to ../../build/roboops_day1/roboops_day1.egg-info/requires.txt
+[1.336s] writing top-level names to ../../build/roboops_day1/roboops_day1.egg-info/top_level.txt
+[1.346s] reading manifest file '../../build/roboops_day1/roboops_day1.egg-info/SOURCES.txt'
+[1.350s] writing manifest file '../../build/roboops_day1/roboops_day1.egg-info/SOURCES.txt'
+[1.352s] running build
+[1.354s] running build_py
+[1.355s] running install
+[1.356s] running install_lib
+[1.360s] running install_data
+[1.361s] running install_egg_info
+[1.364s] removing '/workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1-0.0.0-py3.10.egg-info' (and everything under it)
+[1.369s] Copying ../../build/roboops_day1/roboops_day1.egg-info to /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1-0.0.0-py3.10.egg-info
+[1.402s] running install_scripts
+[1.443s] Installing mission_status_monitor script to /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/roboops_day1
+[1.445s] Installing mission_status_publisher script to /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/roboops_day1
+[1.449s] writing list of installed files to '/workspace/roboops-twin/ros2_ws/build/roboops_day1/install.log'
+[1.506s] Invoked command in '/workspace/roboops-twin/ros2_ws/src/roboops_day1' returned '0': PYTHONPATH=/workspace/roboops-twin/ros2_ws/build/roboops_day1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/roboops_day1 build --build-base /workspace/roboops-twin/ros2_ws/build/roboops_day1/build install --record /workspace/roboops-twin/ros2_ws/build/roboops_day1/install.log --single-version-externally-managed install_data

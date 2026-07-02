@@ -1,0 +1,54 @@
+[0.000000] (-) TimerEvent: {}
+[0.000756] (roboops_day1) JobQueued: {'identifier': 'roboops_day1', 'dependencies': OrderedDict()}
+[0.140198] (-) TimerEvent: {}
+[0.144002] (roboops_day1) JobStarted: {'identifier': 'roboops_day1'}
+[0.242186] (-) TimerEvent: {}
+[0.344944] (-) TimerEvent: {}
+[0.446465] (-) TimerEvent: {}
+[0.547706] (-) TimerEvent: {}
+[0.654141] (-) TimerEvent: {}
+[0.762665] (-) TimerEvent: {}
+[0.864745] (-) TimerEvent: {}
+[0.975658] (-) TimerEvent: {}
+[1.079976] (-) TimerEvent: {}
+[1.182023] (-) TimerEvent: {}
+[1.291674] (-) TimerEvent: {}
+[1.397538] (-) TimerEvent: {}
+[1.501607] (-) TimerEvent: {}
+[1.603437] (-) TimerEvent: {}
+[1.705753] (-) TimerEvent: {}
+[1.807655] (-) TimerEvent: {}
+[1.879364] (roboops_day1) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/roboops_day1', 'build', '--build-base', '/workspace/roboops-twin/ros2_ws/build/roboops_day1/build', 'install', '--record', '/workspace/roboops-twin/ros2_ws/build/roboops_day1/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/workspace/roboops-twin/ros2_ws/src/roboops_day1', 'env': {'HOSTNAME': 'roboops-ros-dev', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'OLDPWD': '/workspace/roboops-twin', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/workspace/roboops-twin/ros2_ws/install', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/workspace/roboops-twin/ros2_ws/install/roboops_day1:/opt/ros/humble', 'PWD': '/workspace/roboops-twin/ros2_ws/build/roboops_day1', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/roboops-twin/ros2_ws/build/roboops_day1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages:/workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[1.907617] (-) TimerEvent: {}
+[2.008762] (-) TimerEvent: {}
+[2.110568] (-) TimerEvent: {}
+[2.228770] (-) TimerEvent: {}
+[2.345873] (-) TimerEvent: {}
+[2.446817] (-) TimerEvent: {}
+[2.510774] (roboops_day1) StdoutLine: {'line': b'running egg_info\n'}
+[2.515574] (roboops_day1) StdoutLine: {'line': b'writing ../../build/roboops_day1/roboops_day1.egg-info/PKG-INFO\n'}
+[2.519834] (roboops_day1) StdoutLine: {'line': b'writing dependency_links to ../../build/roboops_day1/roboops_day1.egg-info/dependency_links.txt\n'}
+[2.525770] (roboops_day1) StdoutLine: {'line': b'writing entry points to ../../build/roboops_day1/roboops_day1.egg-info/entry_points.txt\n'}
+[2.529950] (roboops_day1) StdoutLine: {'line': b'writing requirements to ../../build/roboops_day1/roboops_day1.egg-info/requires.txt\n'}
+[2.535599] (roboops_day1) StdoutLine: {'line': b'writing top-level names to ../../build/roboops_day1/roboops_day1.egg-info/top_level.txt\n'}
+[2.548620] (-) TimerEvent: {}
+[2.565805] (roboops_day1) StdoutLine: {'line': b"reading manifest file '../../build/roboops_day1/roboops_day1.egg-info/SOURCES.txt'\n"}
+[2.578302] (roboops_day1) StdoutLine: {'line': b"writing manifest file '../../build/roboops_day1/roboops_day1.egg-info/SOURCES.txt'\n"}
+[2.581132] (roboops_day1) StdoutLine: {'line': b'running build\n'}
+[2.588057] (roboops_day1) StdoutLine: {'line': b'running build_py\n'}
+[2.593406] (roboops_day1) StdoutLine: {'line': b'running install\n'}
+[2.596321] (roboops_day1) StdoutLine: {'line': b'running install_lib\n'}
+[2.601925] (roboops_day1) StdoutLine: {'line': b'running install_data\n'}
+[2.604414] (roboops_day1) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.608462] (roboops_day1) StdoutLine: {'line': b"removing '/workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[2.618959] (roboops_day1) StdoutLine: {'line': b'Copying ../../build/roboops_day1/roboops_day1.egg-info to /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/python3.10/site-packages/roboops_day1-0.0.0-py3.10.egg-info\n'}
+[2.649739] (-) TimerEvent: {}
+[2.671995] (roboops_day1) StdoutLine: {'line': b'running install_scripts\n'}
+[2.738178] (roboops_day1) StdoutLine: {'line': b'Installing mission_status_monitor script to /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/roboops_day1\n'}
+[2.744108] (roboops_day1) StdoutLine: {'line': b'Installing mission_status_publisher script to /workspace/roboops-twin/ros2_ws/install/roboops_day1/lib/roboops_day1\n'}
+[2.749138] (roboops_day1) StdoutLine: {'line': b"writing list of installed files to '/workspace/roboops-twin/ros2_ws/build/roboops_day1/install.log'\n"}
+[2.752966] (-) TimerEvent: {}
+[2.800388] (roboops_day1) CommandEnded: {'returncode': 0}
+[2.853574] (-) TimerEvent: {}
+[2.895079] (roboops_day1) JobEnded: {'identifier': 'roboops_day1', 'rc': 0}
+[2.903500] (-) EventReactorShutdown: {}
